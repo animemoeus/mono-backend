@@ -1,4 +1,4 @@
-FROM postgres:16
+FROM postgres:19
 
 # Install pgvector
 RUN apt-get update && apt-get install -y postgresql-16-pgvector \
