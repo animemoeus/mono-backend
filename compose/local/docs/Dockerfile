@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.10 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.12 AS uv
 
 # define an alias for the specific python version used in this file.
 FROM docker.io/python:3.14.10-slim-trixie AS python
